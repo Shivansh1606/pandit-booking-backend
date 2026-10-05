@@ -1,0 +1,2 @@
+# Keep the default setup reproducible too; update the snapshot deliberately.
+-r requirements.lock

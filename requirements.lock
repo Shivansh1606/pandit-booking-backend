@@ -1,0 +1,17 @@
+# Tested Python 3.12 dependency snapshot. Install this in CI/deployments.
+# Update deliberately, run pip check and both test suites, then review the diff.
+asgiref==3.12.1
+Django==5.2.17
+django-cors-headers==4.9.0
+django-environ==0.14.0
+djangorestframework==3.16.1
+djangorestframework_simplejwt==5.5.1
+gunicorn==23.0.0
+packaging==26.3
+psycopg==3.3.4
+psycopg-binary==3.3.4
+PyJWT==2.13.0
+sqlparse==0.6.0
+typing_extensions==4.16.0
+tzdata==2026.3
+whitenoise==6.12.0

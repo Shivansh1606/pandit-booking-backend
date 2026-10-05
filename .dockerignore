@@ -1,0 +1,14 @@
+.env
+.env.*
+.git
+.venv
+__pycache__
+*.pyc
+*.sqlite3
+staticfiles
+media
+private_media
+*.pem
+*.key
+htmlcov
+.coverage
